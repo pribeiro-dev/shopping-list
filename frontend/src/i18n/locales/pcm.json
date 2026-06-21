@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Market List"
+  },
+  "auth": {
+    "signInSubtitle": "Sign in to your house.",
+    "username": "Username",
+    "usernamePlaceholder": "Your username",
+    "password": "Password",
+    "passwordPlaceholder": "Your password",
+    "signIn": "Sign in",
+    "needAccount": "You need account? Tell your house admin make e add you.",
+    "wrongCredentials": "Username or password no correct",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "newPasswordHint": "Atleast 8 characters",
+    "mustChangeSubtitle": "Your account dey use temporary password. Set your own one to continue.",
+    "wrongCurrentPassword": "Current password no correct",
+    "tooManyAttempts": "You don try too many times. Abeg wait small and try again."
+  },
+  "common": {
+    "genericError": "Something spoil. Try again."
+  },
+  "lists": {
+    "title": "Your lists",
+    "newList": "New list",
+    "newListPlaceholder": "List name (like: Weekly market)",
+    "emptyTitle": "No list yet",
+    "emptySubtitle": "Make your first list so you fit start to add things.",
+    "cardEmpty": "Empty",
+    "cardSummary": "{{left}} remain · {{total}} total",
+    "deleteConfirm": "You wan delete \"{{name}}\" and all the things inside?"
+  },
+  "list": {
+    "headerFallback": "List",
+    "clearDone": "Clear wetin done finish",
+    "emptyTitle": "Nothing dey the list",
+    "emptySubtitle": "Add wetin you need with the bar for down.",
+    "inCart": "For the cart",
+    "addPlaceholder": "Add something…",
+    "qtyPlaceholder": "How many (like: 2L, 500g, x3)",
+    "addedBy": "{{name}} add am",
+    "gotBy": "{{name}} carry am"
+  },
+  "admin": {
+    "title": "Members",
+    "addMember": "Add member",
+    "usernamePlaceholder": "Username",
+    "displayNamePlaceholder": "Display name",
+    "tempPasswordPlaceholder": "Temporary password (at least 8 letters)",
+    "makeAdmin": "Make this member be admin",
+    "emptyTitle": "No member yet",
+    "emptySubtitle": "Add the first one with the + button.",
+    "badgeAdmin": "Admin",
+    "badgeYou": "You",
+    "removeConfirm": "Remove {{name}}? E go lose access sharp sharp.",
+    "newPasswordPlaceholder": "New password for {{name}}",
+    "setNewPassword": "Set new password",
+    "usernameTaken": "Person don take that username",
+    "createError": "We no fit create the member.",
+    "removeError": "We no fit remove the member.",
+    "resetError": "We no fit reset the password."
+  },
+  "settings": {
+    "title": "Settings",
+    "account": "Account",
+    "language": "Language",
+    "signOut": "Sign out",
+    "appearance": "How E Dey Look",
+    "color": "Color",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeAuto": "Auto",
+    "changePassword": "Change password"
+  },
+  "errors": {
+    "sessionExpired": "Your session don expire. Abeg sign in again.",
+    "usernameTaken": "Dat username don dey used already",
+    "cannotDeleteSelf": "You no fit remove your own account",
+    "cannotDeleteLastAdmin": "You no fit remove the last admin",
+    "userNotFound": "Dat member no dey again"
+  },
+  "a11y": {
+    "signOut": "Sign out",
+    "manageMembers": "Manage members",
+    "settings": "Settings",
+    "backToLists": "Go back to lists",
+    "addItem": "Add something",
+    "addMember": "Add member",
+    "createList": "Create list",
+    "toggleQuantity": "Show how-many field",
+    "check": "Mark",
+    "uncheck": "Unmark",
+    "removeItem": "Remove {{name}}",
+    "deleteList": "Delete {{name}}",
+    "removeMember": "Remove {{name}}",
+    "resetPasswordFor": "Reset password for {{name}}",
+    "back": "Go back"
+  }
+}

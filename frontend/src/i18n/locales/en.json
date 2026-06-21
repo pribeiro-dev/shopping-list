@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Shopping List"
+  },
+  "auth": {
+    "signInSubtitle": "Sign in to your household.",
+    "username": "Username",
+    "usernamePlaceholder": "Your username",
+    "password": "Password",
+    "passwordPlaceholder": "Your password",
+    "signIn": "Sign in",
+    "needAccount": "Need an account? Ask your household admin to add you.",
+    "wrongCredentials": "Wrong username or password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "newPasswordHint": "At least 8 characters",
+    "mustChangeSubtitle": "Your account uses a temporary password. Set your own to continue.",
+    "wrongCurrentPassword": "Current password is incorrect",
+    "tooManyAttempts": "Too many attempts. Please wait and try again."
+  },
+  "common": {
+    "genericError": "Something went wrong. Try again."
+  },
+  "lists": {
+    "title": "Your lists",
+    "newList": "New list",
+    "newListPlaceholder": "List name (e.g. Weekly groceries)",
+    "emptyTitle": "No lists yet",
+    "emptySubtitle": "Create your first list to start adding items.",
+    "cardEmpty": "Empty",
+    "cardSummary": "{{left}} left · {{total}} total",
+    "deleteConfirm": "Delete \"{{name}}\" and all its items?"
+  },
+  "list": {
+    "headerFallback": "List",
+    "clearDone": "Clear done",
+    "emptyTitle": "Nothing on the list",
+    "emptySubtitle": "Add what you need using the bar below.",
+    "inCart": "In the cart",
+    "addPlaceholder": "Add an item…",
+    "qtyPlaceholder": "Quantity (e.g. 2L, 500g, x3)",
+    "addedBy": "Added by {{name}}",
+    "gotBy": "Got by {{name}}"
+  },
+  "admin": {
+    "title": "Members",
+    "addMember": "Add member",
+    "usernamePlaceholder": "Username",
+    "displayNamePlaceholder": "Display name",
+    "tempPasswordPlaceholder": "Temporary password (min 8 chars)",
+    "makeAdmin": "Make this member an admin",
+    "emptyTitle": "No members yet",
+    "emptySubtitle": "Add the first one with the + button.",
+    "badgeAdmin": "Admin",
+    "badgeYou": "You",
+    "removeConfirm": "Remove {{name}}? They'll lose access immediately.",
+    "newPasswordPlaceholder": "New password for {{name}}",
+    "setNewPassword": "Set new password",
+    "usernameTaken": "That username is taken",
+    "createError": "Could not create the member.",
+    "removeError": "Could not remove the member.",
+    "resetError": "Could not reset the password."
+  },
+  "settings": {
+    "title": "Settings",
+    "account": "Account",
+    "language": "Language",
+    "signOut": "Sign out",
+    "appearance": "Appearance",
+    "color": "Color",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeAuto": "Auto",
+    "changePassword": "Change password"
+  },
+  "errors": {
+    "sessionExpired": "Session expired. Please sign in again.",
+    "usernameTaken": "That username is already taken",
+    "cannotDeleteSelf": "You can't remove your own account",
+    "cannotDeleteLastAdmin": "You can't remove the last admin",
+    "userNotFound": "That member no longer exists"
+  },
+  "a11y": {
+    "signOut": "Sign out",
+    "manageMembers": "Manage members",
+    "settings": "Settings",
+    "backToLists": "Back to lists",
+    "addItem": "Add item",
+    "addMember": "Add member",
+    "createList": "Create list",
+    "toggleQuantity": "Toggle quantity field",
+    "check": "Check",
+    "uncheck": "Uncheck",
+    "removeItem": "Remove {{name}}",
+    "deleteList": "Delete {{name}}",
+    "removeMember": "Remove {{name}}",
+    "resetPasswordFor": "Reset password for {{name}}",
+    "back": "Back"
+  }
+}

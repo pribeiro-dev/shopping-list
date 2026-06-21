@@ -1,0 +1,37 @@
+# PostgreSQL override. Use alongside the base file:
+#
+#   docker compose -f docker-compose.yml -f docker-compose.postgres.yml up -d --build
+#
+# This builds the app image with the Postgres driver and points it at a bundled
+# Postgres service instead of SQLite. SQLite stays the default for everyone else.
+services:
+  shopping-list:
+    build:
+      context: .
+      args:
+        INSTALL_DB_EXTRAS: "psycopg[binary]"
+    environment:
+      # Overrides DATA_DIR/SQLite. The secret_key + first-run credentials still
+      # live under /data, so keep the volume mounted.
+      DATABASE_URL: "postgresql+psycopg://shopping:${POSTGRES_PASSWORD:-changeme}@db:5432/shopping"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: shopping
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-changeme}"
+      POSTGRES_DB: shopping
+    volumes:
+      - shopping_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shopping -d shopping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  shopping_pgdata:

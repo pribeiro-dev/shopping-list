@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Lista de Compras"
+  },
+  "auth": {
+    "signInSubtitle": "Inicia sessão na tua casa.",
+    "username": "Nome de utilizador",
+    "usernamePlaceholder": "O teu nome de utilizador",
+    "password": "Palavra-passe",
+    "passwordPlaceholder": "A tua palavra-passe",
+    "signIn": "Iniciar sessão",
+    "needAccount": "Precisas de uma conta? Pede ao administrador da tua casa para te adicionar.",
+    "wrongCredentials": "Nome de utilizador ou palavra-passe incorretos",
+    "currentPassword": "Palavra-passe atual",
+    "newPassword": "Nova palavra-passe",
+    "newPasswordHint": "Pelo menos 8 caracteres",
+    "mustChangeSubtitle": "A tua conta usa uma palavra-passe temporária. Define a tua para continuar.",
+    "wrongCurrentPassword": "A palavra-passe atual está incorreta",
+    "tooManyAttempts": "Demasiadas tentativas. Aguarda e tenta novamente."
+  },
+  "common": {
+    "genericError": "Algo correu mal. Tenta novamente."
+  },
+  "lists": {
+    "title": "As tuas listas",
+    "newList": "Nova lista",
+    "newListPlaceholder": "Nome da lista (ex.: Compras da semana)",
+    "emptyTitle": "Ainda não há listas",
+    "emptySubtitle": "Cria a tua primeira lista para começares a adicionar itens.",
+    "cardEmpty": "Vazia",
+    "cardSummary": "{{left}} em falta · {{total}} no total",
+    "deleteConfirm": "Eliminar \"{{name}}\" e todos os seus itens?"
+  },
+  "list": {
+    "headerFallback": "Lista",
+    "clearDone": "Limpar feitos",
+    "emptyTitle": "Nada na lista",
+    "emptySubtitle": "Adiciona o que precisas na barra abaixo.",
+    "inCart": "No carrinho",
+    "addPlaceholder": "Adicionar um item…",
+    "qtyPlaceholder": "Quantidade (ex.: 2L, 500g, x3)",
+    "addedBy": "Adicionado por {{name}}",
+    "gotBy": "Apanhado por {{name}}"
+  },
+  "admin": {
+    "title": "Membros",
+    "addMember": "Adicionar membro",
+    "usernamePlaceholder": "Nome de utilizador",
+    "displayNamePlaceholder": "Nome a apresentar",
+    "tempPasswordPlaceholder": "Palavra-passe temporária (mín. 8 caracteres)",
+    "makeAdmin": "Tornar este membro administrador",
+    "emptyTitle": "Ainda não há membros",
+    "emptySubtitle": "Adiciona o primeiro com o botão +.",
+    "badgeAdmin": "Admin",
+    "badgeYou": "Tu",
+    "removeConfirm": "Remover {{name}}? Perderá o acesso de imediato.",
+    "newPasswordPlaceholder": "Nova palavra-passe para {{name}}",
+    "setNewPassword": "Definir nova palavra-passe",
+    "usernameTaken": "Esse nome de utilizador já está em uso",
+    "createError": "Não foi possível criar o membro.",
+    "removeError": "Não foi possível remover o membro.",
+    "resetError": "Não foi possível repor a palavra-passe."
+  },
+  "settings": {
+    "title": "Definições",
+    "account": "Conta",
+    "language": "Idioma",
+    "signOut": "Terminar sessão",
+    "appearance": "Aparência",
+    "color": "Cor",
+    "themeLight": "Claro",
+    "themeDark": "Escuro",
+    "themeAuto": "Automático",
+    "changePassword": "Alterar palavra-passe"
+  },
+  "errors": {
+    "sessionExpired": "A sessão expirou. Inicia sessão novamente.",
+    "usernameTaken": "Esse nome de utilizador já está em uso",
+    "cannotDeleteSelf": "Não podes remover a tua própria conta",
+    "cannotDeleteLastAdmin": "Não podes remover o último administrador",
+    "userNotFound": "Esse membro já não existe"
+  },
+  "a11y": {
+    "signOut": "Terminar sessão",
+    "manageMembers": "Gerir membros",
+    "settings": "Definições",
+    "backToLists": "Voltar às listas",
+    "addItem": "Adicionar item",
+    "addMember": "Adicionar membro",
+    "createList": "Criar lista",
+    "toggleQuantity": "Mostrar campo de quantidade",
+    "check": "Marcar",
+    "uncheck": "Desmarcar",
+    "removeItem": "Remover {{name}}",
+    "deleteList": "Eliminar {{name}}",
+    "removeMember": "Remover {{name}}",
+    "resetPasswordFor": "Repor palavra-passe de {{name}}",
+    "back": "Voltar"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "買い物リスト"
+  },
+  "auth": {
+    "signInSubtitle": "あなたの家族にサインインします。",
+    "username": "ユーザー名",
+    "usernamePlaceholder": "ユーザー名",
+    "password": "パスワード",
+    "passwordPlaceholder": "パスワード",
+    "signIn": "サインイン",
+    "needAccount": "アカウントが必要ですか？家族の管理者に追加を依頼してください。",
+    "wrongCredentials": "ユーザー名またはパスワードが違います",
+    "currentPassword": "現在のパスワード",
+    "newPassword": "新しいパスワード",
+    "newPasswordHint": "8文字以上",
+    "mustChangeSubtitle": "アカウントは仮パスワードを使用しています。続けるには新しいパスワードを設定してください。",
+    "wrongCurrentPassword": "現在のパスワードが正しくありません",
+    "tooManyAttempts": "試行回数が多すぎます。しばらくしてから再試行してください。"
+  },
+  "common": {
+    "genericError": "問題が発生しました。もう一度お試しください。"
+  },
+  "lists": {
+    "title": "あなたのリスト",
+    "newList": "新しいリスト",
+    "newListPlaceholder": "リスト名（例：今週の買い物）",
+    "emptyTitle": "まだリストがありません",
+    "emptySubtitle": "最初のリストを作成して、アイテムを追加しましょう。",
+    "cardEmpty": "空",
+    "cardSummary": "残り {{left}} · 合計 {{total}}",
+    "deleteConfirm": "「{{name}}」とすべてのアイテムを削除しますか？"
+  },
+  "list": {
+    "headerFallback": "リスト",
+    "clearDone": "完了を消去",
+    "emptyTitle": "リストには何もありません",
+    "emptySubtitle": "下のバーから必要なものを追加してください。",
+    "inCart": "カートの中",
+    "addPlaceholder": "アイテムを追加…",
+    "qtyPlaceholder": "数量（例：2L、500g、x3）",
+    "addedBy": "{{name}} が追加",
+    "gotBy": "{{name}} が取得"
+  },
+  "admin": {
+    "title": "メンバー",
+    "addMember": "メンバーを追加",
+    "usernamePlaceholder": "ユーザー名",
+    "displayNamePlaceholder": "表示名",
+    "tempPasswordPlaceholder": "仮パスワード（8文字以上）",
+    "makeAdmin": "このメンバーを管理者にする",
+    "emptyTitle": "まだメンバーがいません",
+    "emptySubtitle": "＋ボタンで最初のメンバーを追加してください。",
+    "badgeAdmin": "管理者",
+    "badgeYou": "あなた",
+    "removeConfirm": "{{name}} を削除しますか？すぐにアクセスできなくなります。",
+    "newPasswordPlaceholder": "{{name}} の新しいパスワード",
+    "setNewPassword": "新しいパスワードを設定",
+    "usernameTaken": "このユーザー名は使われています",
+    "createError": "メンバーを作成できませんでした。",
+    "removeError": "メンバーを削除できませんでした。",
+    "resetError": "パスワードをリセットできませんでした。"
+  },
+  "settings": {
+    "title": "設定",
+    "account": "アカウント",
+    "language": "言語",
+    "signOut": "サインアウト",
+    "appearance": "外観",
+    "color": "色",
+    "themeLight": "ライト",
+    "themeDark": "ダーク",
+    "themeAuto": "自動",
+    "changePassword": "パスワードを変更"
+  },
+  "errors": {
+    "sessionExpired": "セッションが切れました。もう一度サインインしてください。",
+    "usernameTaken": "そのユーザー名は既に使われています",
+    "cannotDeleteSelf": "自分のアカウントは削除できません",
+    "cannotDeleteLastAdmin": "最後の管理者は削除できません",
+    "userNotFound": "そのメンバーは存在しません"
+  },
+  "a11y": {
+    "signOut": "サインアウト",
+    "manageMembers": "メンバーを管理",
+    "settings": "設定",
+    "backToLists": "リストに戻る",
+    "addItem": "アイテムを追加",
+    "addMember": "メンバーを追加",
+    "createList": "リストを作成",
+    "toggleQuantity": "数量フィールドを切り替え",
+    "check": "チェック",
+    "uncheck": "チェックを外す",
+    "removeItem": "{{name}} を削除",
+    "deleteList": "{{name}} を削除",
+    "removeMember": "{{name}} を削除",
+    "resetPasswordFor": "{{name}} のパスワードをリセット",
+    "back": "戻る"
+  }
+}

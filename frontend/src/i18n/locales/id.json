@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Daftar Belanja"
+  },
+  "auth": {
+    "signInSubtitle": "Masuk ke rumah tanggamu.",
+    "username": "Nama pengguna",
+    "usernamePlaceholder": "Nama penggunamu",
+    "password": "Kata sandi",
+    "passwordPlaceholder": "Kata sandimu",
+    "signIn": "Masuk",
+    "needAccount": "Butuh akun? Minta admin rumah tanggamu untuk menambahkanmu.",
+    "wrongCredentials": "Nama pengguna atau kata sandi salah",
+    "currentPassword": "Kata sandi saat ini",
+    "newPassword": "Kata sandi baru",
+    "newPasswordHint": "Minimal 8 karakter",
+    "mustChangeSubtitle": "Akun Anda menggunakan kata sandi sementara. Tetapkan milik Anda untuk melanjutkan.",
+    "wrongCurrentPassword": "Kata sandi saat ini salah",
+    "tooManyAttempts": "Terlalu banyak percobaan. Tunggu dan coba lagi."
+  },
+  "common": {
+    "genericError": "Terjadi kesalahan. Coba lagi."
+  },
+  "lists": {
+    "title": "Daftarmu",
+    "newList": "Daftar baru",
+    "newListPlaceholder": "Nama daftar (mis.: Belanja mingguan)",
+    "emptyTitle": "Belum ada daftar",
+    "emptySubtitle": "Buat daftar pertamamu untuk mulai menambahkan item.",
+    "cardEmpty": "Kosong",
+    "cardSummary": "{{left}} tersisa · {{total}} total",
+    "deleteConfirm": "Hapus \"{{name}}\" dan semua itemnya?"
+  },
+  "list": {
+    "headerFallback": "Daftar",
+    "clearDone": "Bersihkan yang selesai",
+    "emptyTitle": "Tidak ada apa pun di daftar",
+    "emptySubtitle": "Tambahkan yang kamu butuhkan dengan bilah di bawah.",
+    "inCart": "Di keranjang",
+    "addPlaceholder": "Tambah item…",
+    "qtyPlaceholder": "Jumlah (mis.: 2L, 500g, x3)",
+    "addedBy": "Ditambahkan oleh {{name}}",
+    "gotBy": "Diambil oleh {{name}}"
+  },
+  "admin": {
+    "title": "Anggota",
+    "addMember": "Tambah anggota",
+    "usernamePlaceholder": "Nama pengguna",
+    "displayNamePlaceholder": "Nama tampilan",
+    "tempPasswordPlaceholder": "Kata sandi sementara (min. 8 karakter)",
+    "makeAdmin": "Jadikan anggota ini admin",
+    "emptyTitle": "Belum ada anggota",
+    "emptySubtitle": "Tambahkan yang pertama dengan tombol +.",
+    "badgeAdmin": "Admin",
+    "badgeYou": "Kamu",
+    "removeConfirm": "Hapus {{name}}? Mereka akan langsung kehilangan akses.",
+    "newPasswordPlaceholder": "Kata sandi baru untuk {{name}}",
+    "setNewPassword": "Setel kata sandi baru",
+    "usernameTaken": "Nama pengguna itu sudah dipakai",
+    "createError": "Tidak dapat membuat anggota.",
+    "removeError": "Tidak dapat menghapus anggota.",
+    "resetError": "Tidak dapat menyetel ulang kata sandi."
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "account": "Akun",
+    "language": "Bahasa",
+    "signOut": "Keluar",
+    "appearance": "Tampilan",
+    "color": "Warna",
+    "themeLight": "Terang",
+    "themeDark": "Gelap",
+    "themeAuto": "Otomatis",
+    "changePassword": "Ubah kata sandi"
+  },
+  "errors": {
+    "sessionExpired": "Sesi berakhir. Silakan masuk lagi.",
+    "usernameTaken": "Nama pengguna itu sudah dipakai",
+    "cannotDeleteSelf": "Anda tidak dapat menghapus akun sendiri",
+    "cannotDeleteLastAdmin": "Anda tidak dapat menghapus admin terakhir",
+    "userNotFound": "Anggota itu sudah tidak ada"
+  },
+  "a11y": {
+    "signOut": "Keluar",
+    "manageMembers": "Kelola anggota",
+    "settings": "Pengaturan",
+    "backToLists": "Kembali ke daftar",
+    "addItem": "Tambah item",
+    "addMember": "Tambah anggota",
+    "createList": "Buat daftar",
+    "toggleQuantity": "Alihkan bidang jumlah",
+    "check": "Centang",
+    "uncheck": "Hapus centang",
+    "removeItem": "Hapus {{name}}",
+    "deleteList": "Hapus {{name}}",
+    "removeMember": "Hapus {{name}}",
+    "resetPasswordFor": "Setel ulang kata sandi untuk {{name}}",
+    "back": "Kembali"
+  }
+}

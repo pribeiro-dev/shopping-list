@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Einkaufsliste"
+  },
+  "auth": {
+    "signInSubtitle": "Melde dich bei deinem Haushalt an.",
+    "username": "Benutzername",
+    "usernamePlaceholder": "Dein Benutzername",
+    "password": "Passwort",
+    "passwordPlaceholder": "Dein Passwort",
+    "signIn": "Anmelden",
+    "needAccount": "Du brauchst ein Konto? Bitte den Administrator deines Haushalts, dich hinzuzufügen.",
+    "wrongCredentials": "Benutzername oder Passwort falsch",
+    "currentPassword": "Aktuelles Passwort",
+    "newPassword": "Neues Passwort",
+    "newPasswordHint": "Mindestens 8 Zeichen",
+    "mustChangeSubtitle": "Dein Konto nutzt ein temporäres Passwort. Lege dein eigenes fest, um fortzufahren.",
+    "wrongCurrentPassword": "Aktuelles Passwort ist falsch",
+    "tooManyAttempts": "Zu viele Versuche. Bitte warte und versuche es erneut."
+  },
+  "common": {
+    "genericError": "Etwas ist schiefgelaufen. Versuche es erneut."
+  },
+  "lists": {
+    "title": "Deine Listen",
+    "newList": "Neue Liste",
+    "newListPlaceholder": "Listenname (z. B. Wocheneinkauf)",
+    "emptyTitle": "Noch keine Listen",
+    "emptySubtitle": "Erstelle deine erste Liste, um Artikel hinzuzufügen.",
+    "cardEmpty": "Leer",
+    "cardSummary": "{{left}} offen · {{total}} gesamt",
+    "deleteConfirm": "\"{{name}}\" und alle Artikel löschen?"
+  },
+  "list": {
+    "headerFallback": "Liste",
+    "clearDone": "Erledigte löschen",
+    "emptyTitle": "Nichts auf der Liste",
+    "emptySubtitle": "Füge unten über die Leiste hinzu, was du brauchst.",
+    "inCart": "Im Einkaufswagen",
+    "addPlaceholder": "Artikel hinzufügen…",
+    "qtyPlaceholder": "Menge (z. B. 2 L, 500 g, x3)",
+    "addedBy": "Hinzugefügt von {{name}}",
+    "gotBy": "Geholt von {{name}}"
+  },
+  "admin": {
+    "title": "Mitglieder",
+    "addMember": "Mitglied hinzufügen",
+    "usernamePlaceholder": "Benutzername",
+    "displayNamePlaceholder": "Anzeigename",
+    "tempPasswordPlaceholder": "Temporäres Passwort (mind. 8 Zeichen)",
+    "makeAdmin": "Dieses Mitglied zum Administrator machen",
+    "emptyTitle": "Noch keine Mitglieder",
+    "emptySubtitle": "Füge das erste mit der Schaltfläche + hinzu.",
+    "badgeAdmin": "Admin",
+    "badgeYou": "Du",
+    "removeConfirm": "{{name}} entfernen? Der Zugriff geht sofort verloren.",
+    "newPasswordPlaceholder": "Neues Passwort für {{name}}",
+    "setNewPassword": "Neues Passwort festlegen",
+    "usernameTaken": "Dieser Benutzername ist bereits vergeben",
+    "createError": "Mitglied konnte nicht erstellt werden.",
+    "removeError": "Mitglied konnte nicht entfernt werden.",
+    "resetError": "Passwort konnte nicht zurückgesetzt werden."
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "account": "Konto",
+    "language": "Sprache",
+    "signOut": "Abmelden",
+    "appearance": "Darstellung",
+    "color": "Farbe",
+    "themeLight": "Hell",
+    "themeDark": "Dunkel",
+    "themeAuto": "Automatisch",
+    "changePassword": "Passwort ändern"
+  },
+  "errors": {
+    "sessionExpired": "Sitzung abgelaufen. Bitte melde dich erneut an.",
+    "usernameTaken": "Dieser Benutzername ist bereits vergeben",
+    "cannotDeleteSelf": "Du kannst dein eigenes Konto nicht entfernen",
+    "cannotDeleteLastAdmin": "Du kannst den letzten Administrator nicht entfernen",
+    "userNotFound": "Dieses Mitglied existiert nicht mehr"
+  },
+  "a11y": {
+    "signOut": "Abmelden",
+    "manageMembers": "Mitglieder verwalten",
+    "settings": "Einstellungen",
+    "backToLists": "Zurück zu den Listen",
+    "addItem": "Artikel hinzufügen",
+    "addMember": "Mitglied hinzufügen",
+    "createList": "Liste erstellen",
+    "toggleQuantity": "Mengenfeld umschalten",
+    "check": "Abhaken",
+    "uncheck": "Häkchen entfernen",
+    "removeItem": "{{name}} entfernen",
+    "deleteList": "{{name}} löschen",
+    "removeMember": "{{name}} entfernen",
+    "resetPasswordFor": "Passwort für {{name}} zurücksetzen",
+    "back": "Zurück"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "কেনাকাটার তালিকা"
+  },
+  "auth": {
+    "signInSubtitle": "আপনার পরিবারে সাইন ইন করুন।",
+    "username": "ইউজারনেম",
+    "usernamePlaceholder": "আপনার ইউজারনেম",
+    "password": "পাসওয়ার্ড",
+    "passwordPlaceholder": "আপনার পাসওয়ার্ড",
+    "signIn": "সাইন ইন",
+    "needAccount": "অ্যাকাউন্ট দরকার? আপনার পরিবারের অ্যাডমিনকে আপনাকে যোগ করতে বলুন।",
+    "wrongCredentials": "ইউজারনেম বা পাসওয়ার্ড ভুল",
+    "currentPassword": "বর্তমান পাসওয়ার্ড",
+    "newPassword": "নতুন পাসওয়ার্ড",
+    "newPasswordHint": "কমপক্ষে ৮টি অক্ষর",
+    "mustChangeSubtitle": "আপনার অ্যাকাউন্ট একটি অস্থায়ী পাসওয়ার্ড ব্যবহার করছে। চালিয়ে যেতে নিজের পাসওয়ার্ড সেট করুন।",
+    "wrongCurrentPassword": "বর্তমান পাসওয়ার্ড ভুল",
+    "tooManyAttempts": "অনেক বেশি চেষ্টা। অপেক্ষা করে আবার চেষ্টা করুন।"
+  },
+  "common": {
+    "genericError": "কিছু একটা ভুল হয়েছে। আবার চেষ্টা করুন।"
+  },
+  "lists": {
+    "title": "আপনার তালিকা",
+    "newList": "নতুন তালিকা",
+    "newListPlaceholder": "তালিকার নাম (যেমন: সাপ্তাহিক বাজার)",
+    "emptyTitle": "এখনও কোনো তালিকা নেই",
+    "emptySubtitle": "আইটেম যোগ করা শুরু করতে আপনার প্রথম তালিকা তৈরি করুন।",
+    "cardEmpty": "খালি",
+    "cardSummary": "{{left}} বাকি · মোট {{total}}",
+    "deleteConfirm": "\"{{name}}\" এবং এর সব আইটেম মুছবেন?"
+  },
+  "list": {
+    "headerFallback": "তালিকা",
+    "clearDone": "সম্পন্নগুলো মুছুন",
+    "emptyTitle": "তালিকায় কিছু নেই",
+    "emptySubtitle": "নিচের বার থেকে যা দরকার যোগ করুন।",
+    "inCart": "কার্টে",
+    "addPlaceholder": "আইটেম যোগ করুন…",
+    "qtyPlaceholder": "পরিমাণ (যেমন: 2L, 500g, x3)",
+    "addedBy": "{{name}} যোগ করেছেন",
+    "gotBy": "{{name}} নিয়েছেন"
+  },
+  "admin": {
+    "title": "সদস্য",
+    "addMember": "সদস্য যোগ করুন",
+    "usernamePlaceholder": "ইউজারনেম",
+    "displayNamePlaceholder": "প্রদর্শিত নাম",
+    "tempPasswordPlaceholder": "অস্থায়ী পাসওয়ার্ড (অন্তত ৬ অক্ষর)",
+    "makeAdmin": "এই সদস্যকে অ্যাডমিন করুন",
+    "emptyTitle": "এখনও কোনো সদস্য নেই",
+    "emptySubtitle": "+ বোতাম দিয়ে প্রথমজনকে যোগ করুন।",
+    "badgeAdmin": "অ্যাডমিন",
+    "badgeYou": "আপনি",
+    "removeConfirm": "{{name}} কে সরাবেন? তারা সঙ্গে সঙ্গে অ্যাক্সেস হারাবে।",
+    "newPasswordPlaceholder": "{{name}} এর জন্য নতুন পাসওয়ার্ড",
+    "setNewPassword": "নতুন পাসওয়ার্ড সেট করুন",
+    "usernameTaken": "এই ইউজারনেম ইতিমধ্যে নেওয়া হয়েছে",
+    "createError": "সদস্য তৈরি করা যায়নি।",
+    "removeError": "সদস্য সরানো যায়নি।",
+    "resetError": "পাসওয়ার্ড রিসেট করা যায়নি।"
+  },
+  "settings": {
+    "title": "সেটিংস",
+    "account": "অ্যাকাউন্ট",
+    "language": "ভাষা",
+    "signOut": "সাইন আউট",
+    "appearance": "চেহারা",
+    "color": "রঙ",
+    "themeLight": "হালকা",
+    "themeDark": "গাঢ়",
+    "themeAuto": "স্বয়ংক্রিয়",
+    "changePassword": "পাসওয়ার্ড পরিবর্তন করুন"
+  },
+  "errors": {
+    "sessionExpired": "সেশন শেষ হয়েছে। আবার সাইন ইন করুন।",
+    "usernameTaken": "এই ব্যবহারকারীর নাম ইতিমধ্যে নেওয়া হয়েছে",
+    "cannotDeleteSelf": "আপনি নিজের অ্যাকাউন্ট সরাতে পারবেন না",
+    "cannotDeleteLastAdmin": "আপনি শেষ অ্যাডমিনকে সরাতে পারবেন না",
+    "userNotFound": "এই সদস্য আর নেই"
+  },
+  "a11y": {
+    "signOut": "সাইন আউট",
+    "manageMembers": "সদস্য পরিচালনা",
+    "settings": "সেটিংস",
+    "backToLists": "তালিকায় ফিরে যান",
+    "addItem": "আইটেম যোগ করুন",
+    "addMember": "সদস্য যোগ করুন",
+    "createList": "তালিকা তৈরি করুন",
+    "toggleQuantity": "পরিমাণ ক্ষেত্র টগল করুন",
+    "check": "চিহ্নিত করুন",
+    "uncheck": "চিহ্ন সরান",
+    "removeItem": "{{name}} সরান",
+    "deleteList": "{{name}} মুছুন",
+    "removeMember": "{{name}} সরান",
+    "resetPasswordFor": "{{name}} এর পাসওয়ার্ড রিসেট করুন",
+    "back": "ফিরুন"
+  }
+}

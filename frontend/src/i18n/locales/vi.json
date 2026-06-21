@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Danh sách mua sắm"
+  },
+  "auth": {
+    "signInSubtitle": "Đăng nhập vào gia đình của bạn.",
+    "username": "Tên đăng nhập",
+    "usernamePlaceholder": "Tên đăng nhập của bạn",
+    "password": "Mật khẩu",
+    "passwordPlaceholder": "Mật khẩu của bạn",
+    "signIn": "Đăng nhập",
+    "needAccount": "Cần tài khoản? Hãy nhờ quản trị viên gia đình thêm bạn.",
+    "wrongCredentials": "Sai tên đăng nhập hoặc mật khẩu",
+    "currentPassword": "Mật khẩu hiện tại",
+    "newPassword": "Mật khẩu mới",
+    "newPasswordHint": "Ít nhất 8 ký tự",
+    "mustChangeSubtitle": "Tài khoản của bạn đang dùng mật khẩu tạm thời. Đặt mật khẩu của bạn để tiếp tục.",
+    "wrongCurrentPassword": "Mật khẩu hiện tại không đúng",
+    "tooManyAttempts": "Quá nhiều lần thử. Vui lòng đợi và thử lại."
+  },
+  "common": {
+    "genericError": "Đã xảy ra lỗi. Vui lòng thử lại."
+  },
+  "lists": {
+    "title": "Danh sách của bạn",
+    "newList": "Danh sách mới",
+    "newListPlaceholder": "Tên danh sách (vd: Mua sắm hàng tuần)",
+    "emptyTitle": "Chưa có danh sách",
+    "emptySubtitle": "Tạo danh sách đầu tiên để bắt đầu thêm món.",
+    "cardEmpty": "Trống",
+    "cardSummary": "còn {{left}} · tổng {{total}}",
+    "deleteConfirm": "Xóa \"{{name}}\" và tất cả các món?"
+  },
+  "list": {
+    "headerFallback": "Danh sách",
+    "clearDone": "Xóa món đã xong",
+    "emptyTitle": "Không có gì trong danh sách",
+    "emptySubtitle": "Thêm thứ bạn cần bằng thanh bên dưới.",
+    "inCart": "Trong giỏ",
+    "addPlaceholder": "Thêm món…",
+    "qtyPlaceholder": "Số lượng (vd: 2L, 500g, x3)",
+    "addedBy": "Được thêm bởi {{name}}",
+    "gotBy": "Được lấy bởi {{name}}"
+  },
+  "admin": {
+    "title": "Thành viên",
+    "addMember": "Thêm thành viên",
+    "usernamePlaceholder": "Tên đăng nhập",
+    "displayNamePlaceholder": "Tên hiển thị",
+    "tempPasswordPlaceholder": "Mật khẩu tạm thời (tối thiểu 8 ký tự)",
+    "makeAdmin": "Đặt thành viên này làm quản trị viên",
+    "emptyTitle": "Chưa có thành viên",
+    "emptySubtitle": "Thêm người đầu tiên bằng nút +.",
+    "badgeAdmin": "Quản trị",
+    "badgeYou": "Bạn",
+    "removeConfirm": "Xóa {{name}}? Họ sẽ mất quyền truy cập ngay lập tức.",
+    "newPasswordPlaceholder": "Mật khẩu mới cho {{name}}",
+    "setNewPassword": "Đặt mật khẩu mới",
+    "usernameTaken": "Tên đăng nhập này đã được dùng",
+    "createError": "Không thể tạo thành viên.",
+    "removeError": "Không thể xóa thành viên.",
+    "resetError": "Không thể đặt lại mật khẩu."
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "account": "Tài khoản",
+    "language": "Ngôn ngữ",
+    "signOut": "Đăng xuất",
+    "appearance": "Giao diện",
+    "color": "Màu sắc",
+    "themeLight": "Sáng",
+    "themeDark": "Tối",
+    "themeAuto": "Tự động",
+    "changePassword": "Đổi mật khẩu"
+  },
+  "errors": {
+    "sessionExpired": "Phiên đã hết hạn. Vui lòng đăng nhập lại.",
+    "usernameTaken": "Tên người dùng này đã được sử dụng",
+    "cannotDeleteSelf": "Bạn không thể xóa tài khoản của chính mình",
+    "cannotDeleteLastAdmin": "Bạn không thể xóa quản trị viên cuối cùng",
+    "userNotFound": "Thành viên này không còn tồn tại"
+  },
+  "a11y": {
+    "signOut": "Đăng xuất",
+    "manageMembers": "Quản lý thành viên",
+    "settings": "Cài đặt",
+    "backToLists": "Quay lại danh sách",
+    "addItem": "Thêm món",
+    "addMember": "Thêm thành viên",
+    "createList": "Tạo danh sách",
+    "toggleQuantity": "Bật/tắt ô số lượng",
+    "check": "Đánh dấu",
+    "uncheck": "Bỏ đánh dấu",
+    "removeItem": "Xóa {{name}}",
+    "deleteList": "Xóa {{name}}",
+    "removeMember": "Xóa {{name}}",
+    "resetPasswordFor": "Đặt lại mật khẩu cho {{name}}",
+    "back": "Quay lại"
+  }
+}

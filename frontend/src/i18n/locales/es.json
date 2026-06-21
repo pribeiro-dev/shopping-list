@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Lista de la compra"
+  },
+  "auth": {
+    "signInSubtitle": "Inicia sesión en tu hogar.",
+    "username": "Nombre de usuario",
+    "usernamePlaceholder": "Tu nombre de usuario",
+    "password": "Contraseña",
+    "passwordPlaceholder": "Tu contraseña",
+    "signIn": "Iniciar sesión",
+    "needAccount": "¿Necesitas una cuenta? Pide al administrador de tu hogar que te añada.",
+    "wrongCredentials": "Usuario o contraseña incorrectos",
+    "currentPassword": "Contraseña actual",
+    "newPassword": "Nueva contraseña",
+    "newPasswordHint": "Al menos 8 caracteres",
+    "mustChangeSubtitle": "Tu cuenta usa una contraseña temporal. Establece la tuya para continuar.",
+    "wrongCurrentPassword": "La contraseña actual es incorrecta",
+    "tooManyAttempts": "Demasiados intentos. Espera e inténtalo de nuevo."
+  },
+  "common": {
+    "genericError": "Algo salió mal. Inténtalo de nuevo."
+  },
+  "lists": {
+    "title": "Tus listas",
+    "newList": "Nueva lista",
+    "newListPlaceholder": "Nombre de la lista (p. ej.: Compra semanal)",
+    "emptyTitle": "Aún no hay listas",
+    "emptySubtitle": "Crea tu primera lista para empezar a añadir artículos.",
+    "cardEmpty": "Vacía",
+    "cardSummary": "{{left}} pendientes · {{total}} en total",
+    "deleteConfirm": "¿Eliminar \"{{name}}\" y todos sus artículos?"
+  },
+  "list": {
+    "headerFallback": "Lista",
+    "clearDone": "Borrar hechos",
+    "emptyTitle": "Nada en la lista",
+    "emptySubtitle": "Añade lo que necesites en la barra de abajo.",
+    "inCart": "En el carrito",
+    "addPlaceholder": "Añadir un artículo…",
+    "qtyPlaceholder": "Cantidad (p. ej.: 2L, 500g, x3)",
+    "addedBy": "Añadido por {{name}}",
+    "gotBy": "Tomado por {{name}}"
+  },
+  "admin": {
+    "title": "Miembros",
+    "addMember": "Añadir miembro",
+    "usernamePlaceholder": "Nombre de usuario",
+    "displayNamePlaceholder": "Nombre visible",
+    "tempPasswordPlaceholder": "Contraseña temporal (mín. 8 caracteres)",
+    "makeAdmin": "Hacer administrador a este miembro",
+    "emptyTitle": "Aún no hay miembros",
+    "emptySubtitle": "Añade el primero con el botón +.",
+    "badgeAdmin": "Admin",
+    "badgeYou": "Tú",
+    "removeConfirm": "¿Quitar a {{name}}? Perderá el acceso de inmediato.",
+    "newPasswordPlaceholder": "Nueva contraseña para {{name}}",
+    "setNewPassword": "Establecer nueva contraseña",
+    "usernameTaken": "Ese nombre de usuario ya está en uso",
+    "createError": "No se pudo crear el miembro.",
+    "removeError": "No se pudo quitar el miembro.",
+    "resetError": "No se pudo restablecer la contraseña."
+  },
+  "settings": {
+    "title": "Ajustes",
+    "account": "Cuenta",
+    "language": "Idioma",
+    "signOut": "Cerrar sesión",
+    "appearance": "Apariencia",
+    "color": "Color",
+    "themeLight": "Claro",
+    "themeDark": "Oscuro",
+    "themeAuto": "Automático",
+    "changePassword": "Cambiar contraseña"
+  },
+  "errors": {
+    "sessionExpired": "La sesión ha caducado. Inicia sesión de nuevo.",
+    "usernameTaken": "Ese nombre de usuario ya está en uso",
+    "cannotDeleteSelf": "No puedes eliminar tu propia cuenta",
+    "cannotDeleteLastAdmin": "No puedes eliminar al último administrador",
+    "userNotFound": "Ese miembro ya no existe"
+  },
+  "a11y": {
+    "signOut": "Cerrar sesión",
+    "manageMembers": "Gestionar miembros",
+    "settings": "Ajustes",
+    "backToLists": "Volver a las listas",
+    "addItem": "Añadir artículo",
+    "addMember": "Añadir miembro",
+    "createList": "Crear lista",
+    "toggleQuantity": "Mostrar campo de cantidad",
+    "check": "Marcar",
+    "uncheck": "Desmarcar",
+    "removeItem": "Quitar {{name}}",
+    "deleteList": "Eliminar {{name}}",
+    "removeMember": "Quitar {{name}}",
+    "resetPasswordFor": "Restablecer contraseña de {{name}}",
+    "back": "Atrás"
+  }
+}

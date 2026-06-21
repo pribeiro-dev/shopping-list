@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "قائمة التسوق"
+  },
+  "auth": {
+    "signInSubtitle": "سجّل الدخول إلى منزلك.",
+    "username": "اسم المستخدم",
+    "usernamePlaceholder": "اسم المستخدم الخاص بك",
+    "password": "كلمة المرور",
+    "passwordPlaceholder": "كلمة المرور الخاصة بك",
+    "signIn": "تسجيل الدخول",
+    "needAccount": "تحتاج إلى حساب؟ اطلب من مسؤول منزلك إضافتك.",
+    "wrongCredentials": "اسم المستخدم أو كلمة المرور غير صحيحة",
+    "currentPassword": "كلمة المرور الحالية",
+    "newPassword": "كلمة المرور الجديدة",
+    "newPasswordHint": "8 أحرف على الأقل",
+    "mustChangeSubtitle": "يستخدم حسابك كلمة مرور مؤقتة. عيّن كلمة المرور الخاصة بك للمتابعة.",
+    "wrongCurrentPassword": "كلمة المرور الحالية غير صحيحة",
+    "tooManyAttempts": "محاولات كثيرة جدًا. انتظر ثم حاول مرة أخرى."
+  },
+  "common": {
+    "genericError": "حدث خطأ ما. حاول مرة أخرى."
+  },
+  "lists": {
+    "title": "قوائمك",
+    "newList": "قائمة جديدة",
+    "newListPlaceholder": "اسم القائمة (مثل: تسوق الأسبوع)",
+    "emptyTitle": "لا توجد قوائم بعد",
+    "emptySubtitle": "أنشئ قائمتك الأولى لبدء إضافة العناصر.",
+    "cardEmpty": "فارغة",
+    "cardSummary": "متبقٍ {{left}} · الإجمالي {{total}}",
+    "deleteConfirm": "حذف \"{{name}}\" وكل عناصرها؟"
+  },
+  "list": {
+    "headerFallback": "قائمة",
+    "clearDone": "مسح المنجز",
+    "emptyTitle": "لا شيء في القائمة",
+    "emptySubtitle": "أضِف ما تحتاجه من الشريط في الأسفل.",
+    "inCart": "في السلة",
+    "addPlaceholder": "أضف عنصرًا…",
+    "qtyPlaceholder": "الكمية (مثل: 2 لتر، 500 غرام، x3)",
+    "addedBy": "أضافه {{name}}",
+    "gotBy": "أحضره {{name}}"
+  },
+  "admin": {
+    "title": "الأعضاء",
+    "addMember": "إضافة عضو",
+    "usernamePlaceholder": "اسم المستخدم",
+    "displayNamePlaceholder": "الاسم المعروض",
+    "tempPasswordPlaceholder": "كلمة مرور مؤقتة (8 أحرف على الأقل)",
+    "makeAdmin": "جعل هذا العضو مسؤولًا",
+    "emptyTitle": "لا يوجد أعضاء بعد",
+    "emptySubtitle": "أضف الأول بزر +.",
+    "badgeAdmin": "مسؤول",
+    "badgeYou": "أنت",
+    "removeConfirm": "إزالة {{name}}؟ سيفقد الوصول فورًا.",
+    "newPasswordPlaceholder": "كلمة مرور جديدة لـ {{name}}",
+    "setNewPassword": "تعيين كلمة مرور جديدة",
+    "usernameTaken": "اسم المستخدم هذا مستخدم بالفعل",
+    "createError": "تعذّر إنشاء العضو.",
+    "removeError": "تعذّر إزالة العضو.",
+    "resetError": "تعذّر إعادة تعيين كلمة المرور."
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "account": "الحساب",
+    "language": "اللغة",
+    "signOut": "تسجيل الخروج",
+    "appearance": "المظهر",
+    "color": "اللون",
+    "themeLight": "فاتح",
+    "themeDark": "داكن",
+    "themeAuto": "تلقائي",
+    "changePassword": "تغيير كلمة المرور"
+  },
+  "errors": {
+    "sessionExpired": "انتهت الجلسة. يرجى تسجيل الدخول مرة أخرى.",
+    "usernameTaken": "اسم المستخدم هذا مستخدم بالفعل",
+    "cannotDeleteSelf": "لا يمكنك حذف حسابك الخاص",
+    "cannotDeleteLastAdmin": "لا يمكنك حذف آخر مسؤول",
+    "userNotFound": "هذا العضو لم يعد موجودًا"
+  },
+  "a11y": {
+    "signOut": "تسجيل الخروج",
+    "manageMembers": "إدارة الأعضاء",
+    "settings": "الإعدادات",
+    "backToLists": "العودة إلى القوائم",
+    "addItem": "إضافة عنصر",
+    "addMember": "إضافة عضو",
+    "createList": "إنشاء قائمة",
+    "toggleQuantity": "تبديل حقل الكمية",
+    "check": "تحديد",
+    "uncheck": "إلغاء التحديد",
+    "removeItem": "إزالة {{name}}",
+    "deleteList": "حذف {{name}}",
+    "removeMember": "إزالة {{name}}",
+    "resetPasswordFor": "إعادة تعيين كلمة مرور {{name}}",
+    "back": "رجوع"
+  }
+}

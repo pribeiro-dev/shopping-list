@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "購物清單"
+  },
+  "auth": {
+    "signInSubtitle": "登入你嘅住戶。",
+    "username": "用戶名",
+    "usernamePlaceholder": "你嘅用戶名",
+    "password": "密碼",
+    "passwordPlaceholder": "你嘅密碼",
+    "signIn": "登入",
+    "needAccount": "要開戶口？叫你住戶嘅管理員加你。",
+    "wrongCredentials": "用戶名或者密碼唔啱",
+    "currentPassword": "目前密碼",
+    "newPassword": "新密碼",
+    "newPasswordHint": "至少 8 個字符",
+    "mustChangeSubtitle": "你個帳戶用緊臨時密碼。設定你自己嘅密碼先可以繼續。",
+    "wrongCurrentPassword": "目前密碼唔啱",
+    "tooManyAttempts": "嘗試太多次，請稍後再試。"
+  },
+  "common": {
+    "genericError": "出咗啲問題，請再試。"
+  },
+  "lists": {
+    "title": "你嘅清單",
+    "newList": "新清單",
+    "newListPlaceholder": "清單名（例如：每週買餸）",
+    "emptyTitle": "重未有清單",
+    "emptySubtitle": "整你第一個清單，開始加嘢。",
+    "cardEmpty": "空",
+    "cardSummary": "重有 {{left}} · 共 {{total}}",
+    "deleteConfirm": "刪除「{{name}}」同埋所有嘢？"
+  },
+  "list": {
+    "headerFallback": "清單",
+    "clearDone": "清除已完成",
+    "emptyTitle": "清單冇嘢",
+    "emptySubtitle": "用下面條欄加你要嘅嘢。",
+    "inCart": "喺購物車",
+    "addPlaceholder": "加嘢…",
+    "qtyPlaceholder": "數量（例如：2公升、500克、x3）",
+    "addedBy": "{{name}} 加咗",
+    "gotBy": "{{name}} 攞咗"
+  },
+  "admin": {
+    "title": "成員",
+    "addMember": "加成員",
+    "usernamePlaceholder": "用戶名",
+    "displayNamePlaceholder": "顯示名",
+    "tempPasswordPlaceholder": "臨時密碼（至少 8 個字符）",
+    "makeAdmin": "將呢個成員設為管理員",
+    "emptyTitle": "重未有成員",
+    "emptySubtitle": "用 + 掣加第一個。",
+    "badgeAdmin": "管理員",
+    "badgeYou": "你",
+    "removeConfirm": "移除 {{name}}？佢會即刻冇咗權限。",
+    "newPasswordPlaceholder": "{{name}} 嘅新密碼",
+    "setNewPassword": "設定新密碼",
+    "usernameTaken": "呢個用戶名已經有人用咗",
+    "createError": "整唔到成員。",
+    "removeError": "移除唔到成員。",
+    "resetError": "重設唔到密碼。"
+  },
+  "settings": {
+    "title": "設定",
+    "account": "戶口",
+    "language": "語言",
+    "signOut": "登出",
+    "appearance": "外觀",
+    "color": "顏色",
+    "themeLight": "淺色",
+    "themeDark": "深色",
+    "themeAuto": "自動",
+    "changePassword": "更改密碼"
+  },
+  "errors": {
+    "sessionExpired": "登入已過期，請再登入。",
+    "usernameTaken": "呢個用戶名已經有人用咗",
+    "cannotDeleteSelf": "你唔可以刪除自己嘅帳戶",
+    "cannotDeleteLastAdmin": "你唔可以刪除最後一個管理員",
+    "userNotFound": "呢位成員已經唔存在"
+  },
+  "a11y": {
+    "signOut": "登出",
+    "manageMembers": "管理成員",
+    "settings": "設定",
+    "backToLists": "返回清單",
+    "addItem": "加嘢",
+    "addMember": "加成員",
+    "createList": "建立清單",
+    "toggleQuantity": "切換數量欄",
+    "check": "剔選",
+    "uncheck": "取消剔選",
+    "removeItem": "移除 {{name}}",
+    "deleteList": "刪除 {{name}}",
+    "removeMember": "移除 {{name}}",
+    "resetPasswordFor": "重設 {{name}} 嘅密碼",
+    "back": "返回"
+  }
+}

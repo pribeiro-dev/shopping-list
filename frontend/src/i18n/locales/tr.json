@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Alışveriş Listesi"
+  },
+  "auth": {
+    "signInSubtitle": "Evine giriş yap.",
+    "username": "Kullanıcı adı",
+    "usernamePlaceholder": "Kullanıcı adın",
+    "password": "Parola",
+    "passwordPlaceholder": "Parolan",
+    "signIn": "Giriş yap",
+    "needAccount": "Hesap mı lazım? Evinin yöneticisinden seni eklemesini iste.",
+    "wrongCredentials": "Kullanıcı adı veya parola yanlış",
+    "currentPassword": "Mevcut parola",
+    "newPassword": "Yeni parola",
+    "newPasswordHint": "En az 8 karakter",
+    "mustChangeSubtitle": "Hesabınız geçici bir parola kullanıyor. Devam etmek için kendi parolanızı belirleyin.",
+    "wrongCurrentPassword": "Mevcut parola yanlış",
+    "tooManyAttempts": "Çok fazla deneme. Lütfen bekleyip tekrar deneyin."
+  },
+  "common": {
+    "genericError": "Bir şeyler ters gitti. Tekrar dene."
+  },
+  "lists": {
+    "title": "Listelerin",
+    "newList": "Yeni liste",
+    "newListPlaceholder": "Liste adı (örn.: Haftalık alışveriş)",
+    "emptyTitle": "Henüz liste yok",
+    "emptySubtitle": "Ürün eklemeye başlamak için ilk listeni oluştur.",
+    "cardEmpty": "Boş",
+    "cardSummary": "{{left}} kaldı · {{total}} toplam",
+    "deleteConfirm": "\"{{name}}\" ve tüm ürünleri silinsin mi?"
+  },
+  "list": {
+    "headerFallback": "Liste",
+    "clearDone": "Tamamlananları temizle",
+    "emptyTitle": "Listede bir şey yok",
+    "emptySubtitle": "İhtiyacın olanı aşağıdaki çubuktan ekle.",
+    "inCart": "Sepette",
+    "addPlaceholder": "Ürün ekle…",
+    "qtyPlaceholder": "Miktar (örn.: 2L, 500g, x3)",
+    "addedBy": "{{name}} ekledi",
+    "gotBy": "{{name}} aldı"
+  },
+  "admin": {
+    "title": "Üyeler",
+    "addMember": "Üye ekle",
+    "usernamePlaceholder": "Kullanıcı adı",
+    "displayNamePlaceholder": "Görünen ad",
+    "tempPasswordPlaceholder": "Geçici parola (en az 8 karakter)",
+    "makeAdmin": "Bu üyeyi yönetici yap",
+    "emptyTitle": "Henüz üye yok",
+    "emptySubtitle": "İlkini + düğmesiyle ekle.",
+    "badgeAdmin": "Yönetici",
+    "badgeYou": "Sen",
+    "removeConfirm": "{{name}} kaldırılsın mı? Erişimi hemen kaybeder.",
+    "newPasswordPlaceholder": "{{name}} için yeni parola",
+    "setNewPassword": "Yeni parola belirle",
+    "usernameTaken": "Bu kullanıcı adı zaten alınmış",
+    "createError": "Üye oluşturulamadı.",
+    "removeError": "Üye kaldırılamadı.",
+    "resetError": "Parola sıfırlanamadı."
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "account": "Hesap",
+    "language": "Dil",
+    "signOut": "Çıkış yap",
+    "appearance": "Görünüm",
+    "color": "Renk",
+    "themeLight": "Açık",
+    "themeDark": "Koyu",
+    "themeAuto": "Otomatik",
+    "changePassword": "Parolayı değiştir"
+  },
+  "errors": {
+    "sessionExpired": "Oturum süresi doldu. Lütfen tekrar giriş yap.",
+    "usernameTaken": "Bu kullanıcı adı zaten alınmış",
+    "cannotDeleteSelf": "Kendi hesabınızı kaldıramazsınız",
+    "cannotDeleteLastAdmin": "Son yöneticiyi kaldıramazsınız",
+    "userNotFound": "Bu üye artık mevcut değil"
+  },
+  "a11y": {
+    "signOut": "Çıkış yap",
+    "manageMembers": "Üyeleri yönet",
+    "settings": "Ayarlar",
+    "backToLists": "Listelere dön",
+    "addItem": "Ürün ekle",
+    "addMember": "Üye ekle",
+    "createList": "Liste oluştur",
+    "toggleQuantity": "Miktar alanını aç/kapat",
+    "check": "İşaretle",
+    "uncheck": "İşareti kaldır",
+    "removeItem": "{{name}} kaldır",
+    "deleteList": "{{name}} sil",
+    "removeMember": "{{name}} kaldır",
+    "resetPasswordFor": "{{name}} için parolayı sıfırla",
+    "back": "Geri"
+  }
+}

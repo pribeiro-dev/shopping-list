@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "खरेदी यादी"
+  },
+  "auth": {
+    "signInSubtitle": "तुमच्या घरात साइन इन करा.",
+    "username": "वापरकर्तानाव",
+    "usernamePlaceholder": "तुमचे वापरकर्तानाव",
+    "password": "पासवर्ड",
+    "passwordPlaceholder": "तुमचा पासवर्ड",
+    "signIn": "साइन इन करा",
+    "needAccount": "खाते हवे आहे? तुमच्या घराच्या अ‍ॅडमिनला तुम्हाला जोडायला सांगा.",
+    "wrongCredentials": "वापरकर्तानाव किंवा पासवर्ड चुकीचा आहे",
+    "currentPassword": "सध्याचा पासवर्ड",
+    "newPassword": "नवीन पासवर्ड",
+    "newPasswordHint": "किमान 8 अक्षरे",
+    "mustChangeSubtitle": "तुमचे खाते तात्पुरता पासवर्ड वापरत आहे. सुरू ठेवण्यासाठी स्वतःचा पासवर्ड सेट करा.",
+    "wrongCurrentPassword": "सध्याचा पासवर्ड चुकीचा आहे",
+    "tooManyAttempts": "खूप जास्त प्रयत्न. कृपया थांबा आणि पुन्हा प्रयत्न करा."
+  },
+  "common": {
+    "genericError": "काहीतरी चुकले. पुन्हा प्रयत्न करा."
+  },
+  "lists": {
+    "title": "तुमच्या याद्या",
+    "newList": "नवीन यादी",
+    "newListPlaceholder": "यादीचे नाव (उदा.: आठवड्याची खरेदी)",
+    "emptyTitle": "अजून यादी नाही",
+    "emptySubtitle": "वस्तू जोडण्यासाठी तुमची पहिली यादी तयार करा.",
+    "cardEmpty": "रिकामी",
+    "cardSummary": "{{left}} बाकी · एकूण {{total}}",
+    "deleteConfirm": "\"{{name}}\" आणि त्यातील सर्व वस्तू हटवायच्या?"
+  },
+  "list": {
+    "headerFallback": "यादी",
+    "clearDone": "पूर्ण झालेले साफ करा",
+    "emptyTitle": "यादीत काही नाही",
+    "emptySubtitle": "खालील पट्टीतून हवे ते जोडा.",
+    "inCart": "टोपलीत",
+    "addPlaceholder": "वस्तू जोडा…",
+    "qtyPlaceholder": "प्रमाण (उदा.: 2L, 500g, x3)",
+    "addedBy": "{{name}} ने जोडले",
+    "gotBy": "{{name}} ने घेतले"
+  },
+  "admin": {
+    "title": "सदस्य",
+    "addMember": "सदस्य जोडा",
+    "usernamePlaceholder": "वापरकर्तानाव",
+    "displayNamePlaceholder": "दर्शनी नाव",
+    "tempPasswordPlaceholder": "तात्पुरता पासवर्ड (किमान 8 अक्षरे)",
+    "makeAdmin": "या सदस्याला अ‍ॅडमिन करा",
+    "emptyTitle": "अजून सदस्य नाहीत",
+    "emptySubtitle": "+ बटणाने पहिला जोडा.",
+    "badgeAdmin": "अ‍ॅडमिन",
+    "badgeYou": "तुम्ही",
+    "removeConfirm": "{{name}} ला काढायचे? त्यांचा प्रवेश लगेच संपेल.",
+    "newPasswordPlaceholder": "{{name}} साठी नवीन पासवर्ड",
+    "setNewPassword": "नवीन पासवर्ड सेट करा",
+    "usernameTaken": "हे वापरकर्तानाव आधीच घेतले आहे",
+    "createError": "सदस्य तयार करता आला नाही.",
+    "removeError": "सदस्य काढता आला नाही.",
+    "resetError": "पासवर्ड रीसेट करता आला नाही."
+  },
+  "settings": {
+    "title": "सेटिंग्ज",
+    "account": "खाते",
+    "language": "भाषा",
+    "signOut": "साइन आउट",
+    "appearance": "स्वरूप",
+    "color": "रंग",
+    "themeLight": "फिकट",
+    "themeDark": "गडद",
+    "themeAuto": "स्वयंचलित",
+    "changePassword": "पासवर्ड बदला"
+  },
+  "errors": {
+    "sessionExpired": "सत्र संपले. कृपया पुन्हा साइन इन करा.",
+    "usernameTaken": "हे वापरकर्तानाव आधीच घेतले आहे",
+    "cannotDeleteSelf": "तुम्ही स्वतःचे खाते काढू शकत नाही",
+    "cannotDeleteLastAdmin": "तुम्ही शेवटचा प्रशासक काढू शकत नाही",
+    "userNotFound": "हा सदस्य आता अस्तित्वात नाही"
+  },
+  "a11y": {
+    "signOut": "साइन आउट",
+    "manageMembers": "सदस्य व्यवस्थापित करा",
+    "settings": "सेटिंग्ज",
+    "backToLists": "याद्यांकडे परत जा",
+    "addItem": "वस्तू जोडा",
+    "addMember": "सदस्य जोडा",
+    "createList": "यादी तयार करा",
+    "toggleQuantity": "प्रमाण फील्ड टॉगल करा",
+    "check": "खूण करा",
+    "uncheck": "खूण काढा",
+    "removeItem": "{{name}} काढा",
+    "deleteList": "{{name}} हटवा",
+    "removeMember": "{{name}} काढा",
+    "resetPasswordFor": "{{name}} चा पासवर्ड रीसेट करा",
+    "back": "मागे"
+  }
+}

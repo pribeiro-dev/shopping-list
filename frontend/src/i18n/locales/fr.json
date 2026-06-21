@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Liste de courses"
+  },
+  "auth": {
+    "signInSubtitle": "Connectez-vous à votre foyer.",
+    "username": "Nom d'utilisateur",
+    "usernamePlaceholder": "Votre nom d'utilisateur",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "Votre mot de passe",
+    "signIn": "Se connecter",
+    "needAccount": "Besoin d'un compte ? Demandez à l'administrateur de votre foyer de vous ajouter.",
+    "wrongCredentials": "Nom d'utilisateur ou mot de passe incorrect",
+    "currentPassword": "Mot de passe actuel",
+    "newPassword": "Nouveau mot de passe",
+    "newPasswordHint": "Au moins 8 caractères",
+    "mustChangeSubtitle": "Votre compte utilise un mot de passe temporaire. Définissez le vôtre pour continuer.",
+    "wrongCurrentPassword": "Le mot de passe actuel est incorrect",
+    "tooManyAttempts": "Trop de tentatives. Patientez et réessayez."
+  },
+  "common": {
+    "genericError": "Une erreur s'est produite. Réessayez."
+  },
+  "lists": {
+    "title": "Vos listes",
+    "newList": "Nouvelle liste",
+    "newListPlaceholder": "Nom de la liste (ex. : Courses de la semaine)",
+    "emptyTitle": "Pas encore de listes",
+    "emptySubtitle": "Créez votre première liste pour commencer à ajouter des articles.",
+    "cardEmpty": "Vide",
+    "cardSummary": "{{left}} à prendre · {{total}} au total",
+    "deleteConfirm": "Supprimer « {{name}} » et tous ses articles ?"
+  },
+  "list": {
+    "headerFallback": "Liste",
+    "clearDone": "Effacer les pris",
+    "emptyTitle": "Rien sur la liste",
+    "emptySubtitle": "Ajoutez ce qu'il vous faut avec la barre ci-dessous.",
+    "inCart": "Dans le panier",
+    "addPlaceholder": "Ajouter un article…",
+    "qtyPlaceholder": "Quantité (ex. : 2 L, 500 g, x3)",
+    "addedBy": "Ajouté par {{name}}",
+    "gotBy": "Pris par {{name}}"
+  },
+  "admin": {
+    "title": "Membres",
+    "addMember": "Ajouter un membre",
+    "usernamePlaceholder": "Nom d'utilisateur",
+    "displayNamePlaceholder": "Nom affiché",
+    "tempPasswordPlaceholder": "Mot de passe temporaire (8 caractères min.)",
+    "makeAdmin": "Faire de ce membre un administrateur",
+    "emptyTitle": "Pas encore de membres",
+    "emptySubtitle": "Ajoutez le premier avec le bouton +.",
+    "badgeAdmin": "Admin",
+    "badgeYou": "Vous",
+    "removeConfirm": "Retirer {{name}} ? L'accès sera perdu immédiatement.",
+    "newPasswordPlaceholder": "Nouveau mot de passe pour {{name}}",
+    "setNewPassword": "Définir le mot de passe",
+    "usernameTaken": "Ce nom d'utilisateur est déjà pris",
+    "createError": "Impossible de créer le membre.",
+    "removeError": "Impossible de retirer le membre.",
+    "resetError": "Impossible de réinitialiser le mot de passe."
+  },
+  "settings": {
+    "title": "Paramètres",
+    "account": "Compte",
+    "language": "Langue",
+    "signOut": "Se déconnecter",
+    "appearance": "Apparence",
+    "color": "Couleur",
+    "themeLight": "Clair",
+    "themeDark": "Sombre",
+    "themeAuto": "Auto",
+    "changePassword": "Changer le mot de passe"
+  },
+  "errors": {
+    "sessionExpired": "Session expirée. Veuillez vous reconnecter.",
+    "usernameTaken": "Ce nom d'utilisateur est déjà pris",
+    "cannotDeleteSelf": "Vous ne pouvez pas supprimer votre propre compte",
+    "cannotDeleteLastAdmin": "Vous ne pouvez pas supprimer le dernier administrateur",
+    "userNotFound": "Ce membre n'existe plus"
+  },
+  "a11y": {
+    "signOut": "Se déconnecter",
+    "manageMembers": "Gérer les membres",
+    "settings": "Paramètres",
+    "backToLists": "Retour aux listes",
+    "addItem": "Ajouter un article",
+    "addMember": "Ajouter un membre",
+    "createList": "Créer la liste",
+    "toggleQuantity": "Afficher le champ quantité",
+    "check": "Cocher",
+    "uncheck": "Décocher",
+    "removeItem": "Retirer {{name}}",
+    "deleteList": "Supprimer {{name}}",
+    "removeMember": "Retirer {{name}}",
+    "resetPasswordFor": "Réinitialiser le mot de passe de {{name}}",
+    "back": "Retour"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "షాపింగ్ జాబితా"
+  },
+  "auth": {
+    "signInSubtitle": "మీ ఇంటికి సైన్ ఇన్ అవ్వండి.",
+    "username": "వాడుకరి పేరు",
+    "usernamePlaceholder": "మీ వాడుకరి పేరు",
+    "password": "పాస్‌వర్డ్",
+    "passwordPlaceholder": "మీ పాస్‌వర్డ్",
+    "signIn": "సైన్ ఇన్",
+    "needAccount": "ఖాతా కావాలా? మిమ్మల్ని జోడించమని మీ ఇంటి అడ్మిన్‌ను అడగండి.",
+    "wrongCredentials": "వాడుకరి పేరు లేదా పాస్‌వర్డ్ తప్పు",
+    "currentPassword": "ప్రస్తుత పాస్‌వర్డ్",
+    "newPassword": "కొత్త పాస్‌వర్డ్",
+    "newPasswordHint": "కనీసం 8 అక్షరాలు",
+    "mustChangeSubtitle": "మీ ఖాతా తాత్కాలిక పాస్‌వర్డ్‌ను ఉపయోగిస్తోంది. కొనసాగించడానికి మీ స్వంతదాన్ని సెట్ చేయండి.",
+    "wrongCurrentPassword": "ప్రస్తుత పాస్‌వర్డ్ తప్పు",
+    "tooManyAttempts": "చాలా ఎక్కువ ప్రయత్నాలు. దయచేసి వేచి మళ్లీ ప్రయత్నించండి."
+  },
+  "common": {
+    "genericError": "ఏదో తప్పు జరిగింది. మళ్లీ ప్రయత్నించండి."
+  },
+  "lists": {
+    "title": "మీ జాబితాలు",
+    "newList": "కొత్త జాబితా",
+    "newListPlaceholder": "జాబితా పేరు (ఉదా.: వారపు షాపింగ్)",
+    "emptyTitle": "ఇంకా జాబితాలు లేవు",
+    "emptySubtitle": "వస్తువులు జోడించడం మొదలుపెట్టడానికి మీ మొదటి జాబితాను సృష్టించండి.",
+    "cardEmpty": "ఖాళీ",
+    "cardSummary": "{{left}} మిగిలి · మొత్తం {{total}}",
+    "deleteConfirm": "\"{{name}}\" మరియు దాని అన్ని వస్తువులను తొలగించాలా?"
+  },
+  "list": {
+    "headerFallback": "జాబితా",
+    "clearDone": "పూర్తయినవి తొలగించు",
+    "emptyTitle": "జాబితాలో ఏమీ లేదు",
+    "emptySubtitle": "కింది బార్ నుండి మీకు కావలసినవి జోడించండి.",
+    "inCart": "బండిలో",
+    "addPlaceholder": "వస్తువు జోడించు…",
+    "qtyPlaceholder": "పరిమాణం (ఉదా.: 2L, 500g, x3)",
+    "addedBy": "{{name}} జోడించారు",
+    "gotBy": "{{name}} తీసుకున్నారు"
+  },
+  "admin": {
+    "title": "సభ్యులు",
+    "addMember": "సభ్యుడిని జోడించు",
+    "usernamePlaceholder": "వాడుకరి పేరు",
+    "displayNamePlaceholder": "ప్రదర్శన పేరు",
+    "tempPasswordPlaceholder": "తాత్కాలిక పాస్‌వర్డ్ (కనీసం 8 అక్షరాలు)",
+    "makeAdmin": "ఈ సభ్యుడిని అడ్మిన్‌గా చేయి",
+    "emptyTitle": "ఇంకా సభ్యులు లేరు",
+    "emptySubtitle": "+ బటన్‌తో మొదటివారిని జోడించండి.",
+    "badgeAdmin": "అడ్మిన్",
+    "badgeYou": "మీరు",
+    "removeConfirm": "{{name}}ను తొలగించాలా? వారు వెంటనే యాక్సెస్ కోల్పోతారు.",
+    "newPasswordPlaceholder": "{{name}} కోసం కొత్త పాస్‌వర్డ్",
+    "setNewPassword": "కొత్త పాస్‌వర్డ్ సెట్ చేయి",
+    "usernameTaken": "ఆ వాడుకరి పేరు ఇప్పటికే వాడుకలో ఉంది",
+    "createError": "సభ్యుడిని సృష్టించలేకపోయాం.",
+    "removeError": "సభ్యుడిని తొలగించలేకపోయాం.",
+    "resetError": "పాస్‌వర్డ్‌ను రీసెట్ చేయలేకపోయాం."
+  },
+  "settings": {
+    "title": "సెట్టింగ్‌లు",
+    "account": "ఖాతా",
+    "language": "భాష",
+    "signOut": "సైన్ అవుట్",
+    "appearance": "రూపం",
+    "color": "రంగు",
+    "themeLight": "లేత",
+    "themeDark": "ముదురు",
+    "themeAuto": "స్వయంచాలకం",
+    "changePassword": "పాస్‌వర్డ్ మార్చండి"
+  },
+  "errors": {
+    "sessionExpired": "సెషన్ ముగిసింది. దయచేసి మళ్లీ సైన్ ఇన్ అవ్వండి.",
+    "usernameTaken": "ఆ యూజర్‌నేమ్ ఇప్పటికే వాడుకలో ఉంది",
+    "cannotDeleteSelf": "మీ స్వంత ఖాతాను తీసివేయలేరు",
+    "cannotDeleteLastAdmin": "చివరి అడ్మిన్‌ను తీసివేయలేరు",
+    "userNotFound": "ఆ సభ్యుడు ఇకపై లేరు"
+  },
+  "a11y": {
+    "signOut": "సైన్ అవుట్",
+    "manageMembers": "సభ్యులను నిర్వహించు",
+    "settings": "సెట్టింగ్‌లు",
+    "backToLists": "జాబితాలకు తిరిగి వెళ్లు",
+    "addItem": "వస్తువు జోడించు",
+    "addMember": "సభ్యుడిని జోడించు",
+    "createList": "జాబితా సృష్టించు",
+    "toggleQuantity": "పరిమాణ ఫీల్డ్‌ను టోగుల్ చేయి",
+    "check": "గుర్తించు",
+    "uncheck": "గుర్తు తీసివేయి",
+    "removeItem": "{{name}}ను తొలగించు",
+    "deleteList": "{{name}}ను తొలగించు",
+    "removeMember": "{{name}}ను తొలగించు",
+    "resetPasswordFor": "{{name}} పాస్‌వర్డ్‌ను రీసెట్ చేయి",
+    "back": "వెనుకకు"
+  }
+}

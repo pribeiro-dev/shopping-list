@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "购物清单"
+  },
+  "auth": {
+    "signInSubtitle": "登录你的家庭。",
+    "username": "用户名",
+    "usernamePlaceholder": "你的用户名",
+    "password": "密码",
+    "passwordPlaceholder": "你的密码",
+    "signIn": "登录",
+    "needAccount": "需要账号？请让你家庭的管理员添加你。",
+    "wrongCredentials": "用户名或密码错误",
+    "currentPassword": "当前密码",
+    "newPassword": "新密码",
+    "newPasswordHint": "至少 8 个字符",
+    "mustChangeSubtitle": "您的账户使用临时密码。请设置自己的密码以继续。",
+    "wrongCurrentPassword": "当前密码不正确",
+    "tooManyAttempts": "尝试次数过多，请稍后再试。"
+  },
+  "common": {
+    "genericError": "出了点问题，请重试。"
+  },
+  "lists": {
+    "title": "你的清单",
+    "newList": "新建清单",
+    "newListPlaceholder": "清单名称（例如：每周采购）",
+    "emptyTitle": "还没有清单",
+    "emptySubtitle": "创建第一个清单，开始添加物品。",
+    "cardEmpty": "空",
+    "cardSummary": "还剩 {{left}} · 共 {{total}}",
+    "deleteConfirm": "删除“{{name}}”及其所有物品？"
+  },
+  "list": {
+    "headerFallback": "清单",
+    "clearDone": "清除已完成",
+    "emptyTitle": "清单是空的",
+    "emptySubtitle": "用下方的栏添加你需要的东西。",
+    "inCart": "已放入购物车",
+    "addPlaceholder": "添加物品…",
+    "qtyPlaceholder": "数量（例如：2升、500克、x3）",
+    "addedBy": "由 {{name}} 添加",
+    "gotBy": "由 {{name}} 取得"
+  },
+  "admin": {
+    "title": "成员",
+    "addMember": "添加成员",
+    "usernamePlaceholder": "用户名",
+    "displayNamePlaceholder": "显示名称",
+    "tempPasswordPlaceholder": "临时密码（至少 8 个字符）",
+    "makeAdmin": "将该成员设为管理员",
+    "emptyTitle": "还没有成员",
+    "emptySubtitle": "用 + 按钮添加第一个。",
+    "badgeAdmin": "管理员",
+    "badgeYou": "你",
+    "removeConfirm": "移除 {{name}}？将立即失去访问权限。",
+    "newPasswordPlaceholder": "{{name}} 的新密码",
+    "setNewPassword": "设置新密码",
+    "usernameTaken": "该用户名已被占用",
+    "createError": "无法创建成员。",
+    "removeError": "无法移除成员。",
+    "resetError": "无法重置密码。"
+  },
+  "settings": {
+    "title": "设置",
+    "account": "账号",
+    "language": "语言",
+    "signOut": "退出登录",
+    "appearance": "外观",
+    "color": "颜色",
+    "themeLight": "浅色",
+    "themeDark": "深色",
+    "themeAuto": "自动",
+    "changePassword": "修改密码"
+  },
+  "errors": {
+    "sessionExpired": "会话已过期，请重新登录。",
+    "usernameTaken": "该用户名已被占用",
+    "cannotDeleteSelf": "你不能删除自己的账户",
+    "cannotDeleteLastAdmin": "不能删除最后一名管理员",
+    "userNotFound": "该成员已不存在"
+  },
+  "a11y": {
+    "signOut": "退出登录",
+    "manageMembers": "管理成员",
+    "settings": "设置",
+    "backToLists": "返回清单",
+    "addItem": "添加物品",
+    "addMember": "添加成员",
+    "createList": "创建清单",
+    "toggleQuantity": "切换数量字段",
+    "check": "勾选",
+    "uncheck": "取消勾选",
+    "removeItem": "移除 {{name}}",
+    "deleteList": "删除 {{name}}",
+    "removeMember": "移除 {{name}}",
+    "resetPasswordFor": "重置 {{name}} 的密码",
+    "back": "返回"
+  }
+}

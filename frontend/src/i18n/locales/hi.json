@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "खरीदारी सूची"
+  },
+  "auth": {
+    "signInSubtitle": "अपने घर में साइन इन करें।",
+    "username": "उपयोगकर्ता नाम",
+    "usernamePlaceholder": "आपका उपयोगकर्ता नाम",
+    "password": "पासवर्ड",
+    "passwordPlaceholder": "आपका पासवर्ड",
+    "signIn": "साइन इन करें",
+    "needAccount": "खाता चाहिए? अपने घर के एडमिन से आपको जोड़ने के लिए कहें।",
+    "wrongCredentials": "उपयोगकर्ता नाम या पासवर्ड गलत है",
+    "currentPassword": "मौजूदा पासवर्ड",
+    "newPassword": "नया पासवर्ड",
+    "newPasswordHint": "कम से कम 8 अक्षर",
+    "mustChangeSubtitle": "आपका खाता अस्थायी पासवर्ड उपयोग कर रहा है। जारी रखने के लिए अपना पासवर्ड सेट करें।",
+    "wrongCurrentPassword": "मौजूदा पासवर्ड गलत है",
+    "tooManyAttempts": "बहुत अधिक प्रयास। कृपया प्रतीक्षा करें और पुनः प्रयास करें।"
+  },
+  "common": {
+    "genericError": "कुछ गलत हो गया। फिर से कोशिश करें।"
+  },
+  "lists": {
+    "title": "आपकी सूचियाँ",
+    "newList": "नई सूची",
+    "newListPlaceholder": "सूची का नाम (जैसे: साप्ताहिक खरीदारी)",
+    "emptyTitle": "अभी कोई सूची नहीं",
+    "emptySubtitle": "आइटम जोड़ना शुरू करने के लिए अपनी पहली सूची बनाएँ।",
+    "cardEmpty": "खाली",
+    "cardSummary": "{{left}} बचे · {{total}} कुल",
+    "deleteConfirm": "\"{{name}}\" और उसके सभी आइटम हटाएँ?"
+  },
+  "list": {
+    "headerFallback": "सूची",
+    "clearDone": "पूर्ण किए हटाएँ",
+    "emptyTitle": "सूची में कुछ नहीं है",
+    "emptySubtitle": "नीचे दिए बार से जो चाहिए वह जोड़ें।",
+    "inCart": "कार्ट में",
+    "addPlaceholder": "आइटम जोड़ें…",
+    "qtyPlaceholder": "मात्रा (जैसे: 2L, 500g, x3)",
+    "addedBy": "{{name}} द्वारा जोड़ा गया",
+    "gotBy": "{{name}} द्वारा लिया गया"
+  },
+  "admin": {
+    "title": "सदस्य",
+    "addMember": "सदस्य जोड़ें",
+    "usernamePlaceholder": "उपयोगकर्ता नाम",
+    "displayNamePlaceholder": "प्रदर्शित नाम",
+    "tempPasswordPlaceholder": "अस्थायी पासवर्ड (कम से कम 8 अक्षर)",
+    "makeAdmin": "इस सदस्य को एडमिन बनाएँ",
+    "emptyTitle": "अभी कोई सदस्य नहीं",
+    "emptySubtitle": "+ बटन से पहला जोड़ें।",
+    "badgeAdmin": "एडमिन",
+    "badgeYou": "आप",
+    "removeConfirm": "{{name}} को हटाएँ? उनकी पहुँच तुरंत समाप्त हो जाएगी।",
+    "newPasswordPlaceholder": "{{name}} के लिए नया पासवर्ड",
+    "setNewPassword": "नया पासवर्ड सेट करें",
+    "usernameTaken": "यह उपयोगकर्ता नाम पहले से लिया गया है",
+    "createError": "सदस्य नहीं बनाया जा सका।",
+    "removeError": "सदस्य नहीं हटाया जा सका।",
+    "resetError": "पासवर्ड रीसेट नहीं किया जा सका।"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "account": "खाता",
+    "language": "भाषा",
+    "signOut": "साइन आउट",
+    "appearance": "दिखावट",
+    "color": "रंग",
+    "themeLight": "हल्का",
+    "themeDark": "गहरा",
+    "themeAuto": "स्वचालित",
+    "changePassword": "पासवर्ड बदलें"
+  },
+  "errors": {
+    "sessionExpired": "सत्र समाप्त हो गया। कृपया फिर से साइन इन करें।",
+    "usernameTaken": "यह उपयोगकर्ता नाम पहले से लिया गया है",
+    "cannotDeleteSelf": "आप अपना खुद का खाता नहीं हटा सकते",
+    "cannotDeleteLastAdmin": "आप अंतिम व्यवस्थापक को नहीं हटा सकते",
+    "userNotFound": "यह सदस्य अब मौजूद नहीं है"
+  },
+  "a11y": {
+    "signOut": "साइन आउट",
+    "manageMembers": "सदस्य प्रबंधित करें",
+    "settings": "सेटिंग्स",
+    "backToLists": "सूचियों पर वापस जाएँ",
+    "addItem": "आइटम जोड़ें",
+    "addMember": "सदस्य जोड़ें",
+    "createList": "सूची बनाएँ",
+    "toggleQuantity": "मात्रा फ़ील्ड टॉगल करें",
+    "check": "चिह्नित करें",
+    "uncheck": "चिह्न हटाएँ",
+    "removeItem": "{{name}} हटाएँ",
+    "deleteList": "{{name}} हटाएँ",
+    "removeMember": "{{name}} हटाएँ",
+    "resetPasswordFor": "{{name}} का पासवर्ड रीसेट करें",
+    "back": "वापस"
+  }
+}

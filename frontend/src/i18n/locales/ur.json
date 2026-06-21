@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "خریداری کی فہرست"
+  },
+  "auth": {
+    "signInSubtitle": "اپنے گھر میں سائن اِن کریں۔",
+    "username": "صارف نام",
+    "usernamePlaceholder": "آپ کا صارف نام",
+    "password": "پاس ورڈ",
+    "passwordPlaceholder": "آپ کا پاس ورڈ",
+    "signIn": "سائن اِن",
+    "needAccount": "اکاؤنٹ چاہیے؟ اپنے گھر کے ایڈمن سے آپ کو شامل کرنے کو کہیں۔",
+    "wrongCredentials": "صارف نام یا پاس ورڈ غلط ہے",
+    "currentPassword": "موجودہ پاس ورڈ",
+    "newPassword": "نیا پاس ورڈ",
+    "newPasswordHint": "کم از کم 8 حروف",
+    "mustChangeSubtitle": "آپ کا اکاؤنٹ عارضی پاس ورڈ استعمال کر رہا ہے۔ جاری رکھنے کے لیے اپنا پاس ورڈ مقرر کریں۔",
+    "wrongCurrentPassword": "موجودہ پاس ورڈ غلط ہے",
+    "tooManyAttempts": "بہت زیادہ کوششیں۔ براہ کرم انتظار کریں اور دوبارہ کوشش کریں۔"
+  },
+  "common": {
+    "genericError": "کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔"
+  },
+  "lists": {
+    "title": "آپ کی فہرستیں",
+    "newList": "نئی فہرست",
+    "newListPlaceholder": "فہرست کا نام (مثلاً: ہفتہ وار خریداری)",
+    "emptyTitle": "ابھی کوئی فہرست نہیں",
+    "emptySubtitle": "آئٹمز شامل کرنے کے لیے اپنی پہلی فہرست بنائیں۔",
+    "cardEmpty": "خالی",
+    "cardSummary": "{{left}} باقی · کل {{total}}",
+    "deleteConfirm": "\"{{name}}\" اور اس کے تمام آئٹمز حذف کریں؟"
+  },
+  "list": {
+    "headerFallback": "فہرست",
+    "clearDone": "مکمل شدہ صاف کریں",
+    "emptyTitle": "فہرست میں کچھ نہیں",
+    "emptySubtitle": "نیچے دی گئی بار سے جو چاہیے شامل کریں۔",
+    "inCart": "ٹوکری میں",
+    "addPlaceholder": "آئٹم شامل کریں…",
+    "qtyPlaceholder": "مقدار (مثلاً: 2L، 500g، x3)",
+    "addedBy": "{{name}} نے شامل کیا",
+    "gotBy": "{{name}} نے لیا"
+  },
+  "admin": {
+    "title": "اراکین",
+    "addMember": "رکن شامل کریں",
+    "usernamePlaceholder": "صارف نام",
+    "displayNamePlaceholder": "ظاہر ہونے والا نام",
+    "tempPasswordPlaceholder": "عارضی پاس ورڈ (کم از کم 8 حروف)",
+    "makeAdmin": "اس رکن کو ایڈمن بنائیں",
+    "emptyTitle": "ابھی کوئی رکن نہیں",
+    "emptySubtitle": "+ بٹن سے پہلا شامل کریں۔",
+    "badgeAdmin": "ایڈمن",
+    "badgeYou": "آپ",
+    "removeConfirm": "{{name}} کو ہٹائیں؟ ان کی رسائی فوراً ختم ہو جائے گی۔",
+    "newPasswordPlaceholder": "{{name}} کے لیے نیا پاس ورڈ",
+    "setNewPassword": "نیا پاس ورڈ مقرر کریں",
+    "usernameTaken": "یہ صارف نام پہلے سے لیا جا چکا ہے",
+    "createError": "رکن نہیں بنایا جا سکا۔",
+    "removeError": "رکن نہیں ہٹایا جا سکا۔",
+    "resetError": "پاس ورڈ ری سیٹ نہیں ہو سکا۔"
+  },
+  "settings": {
+    "title": "ترتیبات",
+    "account": "اکاؤنٹ",
+    "language": "زبان",
+    "signOut": "سائن آؤٹ",
+    "appearance": "ظاہری شکل",
+    "color": "رنگ",
+    "themeLight": "ہلکا",
+    "themeDark": "گہرا",
+    "themeAuto": "خودکار",
+    "changePassword": "پاس ورڈ تبدیل کریں"
+  },
+  "errors": {
+    "sessionExpired": "سیشن ختم ہو گیا۔ براہ کرم دوبارہ سائن اِن کریں۔",
+    "usernameTaken": "یہ صارف نام پہلے سے استعمال میں ہے",
+    "cannotDeleteSelf": "آپ اپنا اکاؤنٹ نہیں ہٹا سکتے",
+    "cannotDeleteLastAdmin": "آپ آخری ایڈمن کو نہیں ہٹا سکتے",
+    "userNotFound": "یہ رکن اب موجود نہیں"
+  },
+  "a11y": {
+    "signOut": "سائن آؤٹ",
+    "manageMembers": "اراکین کا انتظام",
+    "settings": "ترتیبات",
+    "backToLists": "فہرستوں پر واپس جائیں",
+    "addItem": "آئٹم شامل کریں",
+    "addMember": "رکن شامل کریں",
+    "createList": "فہرست بنائیں",
+    "toggleQuantity": "مقدار کا خانہ ٹوگل کریں",
+    "check": "نشان زد کریں",
+    "uncheck": "نشان ہٹائیں",
+    "removeItem": "{{name}} ہٹائیں",
+    "deleteList": "{{name}} حذف کریں",
+    "removeMember": "{{name}} ہٹائیں",
+    "resetPasswordFor": "{{name}} کا پاس ورڈ ری سیٹ کریں",
+    "back": "واپس"
+  }
+}

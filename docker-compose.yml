@@ -1,0 +1,59 @@
+services:
+  shopping-list:
+    # Build locally, or use the published multi-arch image instead:
+    #   image: ghcr.io/OWNER/REPO:latest
+    build: .
+    image: shopping-list:latest
+    container_name: shopping-list
+    restart: unless-stopped
+    env_file: .env
+
+    # ---- Hardening ----
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true            # rootfs is read-only; app writes only to the volume
+    tmpfs:
+      - /tmp
+    pids_limit: 256
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256M
+
+    ports:
+      # Drop this if you only reach the app through Traefik on a shared network.
+      - "8000:8000"
+    volumes:
+      - shopping_data:/data
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/api/health').status==200 else 1)"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+    # ---- Optional: expose via your existing Traefik + Cloudflare Tunnel ----
+    # Uncomment, attach your Traefik network below, and set your hostname.
+    # Behind Traefik + cloudflared, also set TRUSTED_PROXY_COUNT=2 in .env.
+    # labels:
+    #   - "traefik.enable=true"
+    #   - "traefik.http.routers.shopping.rule=Host(`shopping.example.com`)"
+    #   - "traefik.http.routers.shopping.entrypoints=websecure"
+    #   - "traefik.http.routers.shopping.tls=true"
+    #   - "traefik.http.services.shopping.loadbalancer.server.port=8000"
+    # networks:
+    #   - traefik
+
+volumes:
+  shopping_data:
+
+# networks:
+#   traefik:
+#     external: true

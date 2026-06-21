@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "Список покупок"
+  },
+  "auth": {
+    "signInSubtitle": "Войдите в свой дом.",
+    "username": "Имя пользователя",
+    "usernamePlaceholder": "Ваше имя пользователя",
+    "password": "Пароль",
+    "passwordPlaceholder": "Ваш пароль",
+    "signIn": "Войти",
+    "needAccount": "Нужен аккаунт? Попросите администратора вашего дома добавить вас.",
+    "wrongCredentials": "Неверное имя пользователя или пароль",
+    "currentPassword": "Текущий пароль",
+    "newPassword": "Новый пароль",
+    "newPasswordHint": "Не менее 8 символов",
+    "mustChangeSubtitle": "Ваша учётная запись использует временный пароль. Задайте свой, чтобы продолжить.",
+    "wrongCurrentPassword": "Неверный текущий пароль",
+    "tooManyAttempts": "Слишком много попыток. Подождите и попробуйте снова."
+  },
+  "common": {
+    "genericError": "Что-то пошло не так. Попробуйте снова."
+  },
+  "lists": {
+    "title": "Ваши списки",
+    "newList": "Новый список",
+    "newListPlaceholder": "Название списка (напр.: Покупки на неделю)",
+    "emptyTitle": "Пока нет списков",
+    "emptySubtitle": "Создайте первый список, чтобы добавлять товары.",
+    "cardEmpty": "Пусто",
+    "cardSummary": "осталось {{left}} · всего {{total}}",
+    "deleteConfirm": "Удалить «{{name}}» и все товары?"
+  },
+  "list": {
+    "headerFallback": "Список",
+    "clearDone": "Очистить готовое",
+    "emptyTitle": "В списке ничего нет",
+    "emptySubtitle": "Добавьте нужное в строке внизу.",
+    "inCart": "В корзине",
+    "addPlaceholder": "Добавить товар…",
+    "qtyPlaceholder": "Количество (напр.: 2 л, 500 г, x3)",
+    "addedBy": "Добавил(а) {{name}}",
+    "gotBy": "Взял(а) {{name}}"
+  },
+  "admin": {
+    "title": "Участники",
+    "addMember": "Добавить участника",
+    "usernamePlaceholder": "Имя пользователя",
+    "displayNamePlaceholder": "Отображаемое имя",
+    "tempPasswordPlaceholder": "Временный пароль (мин. 8 символов)",
+    "makeAdmin": "Сделать этого участника администратором",
+    "emptyTitle": "Пока нет участников",
+    "emptySubtitle": "Добавьте первого кнопкой +.",
+    "badgeAdmin": "Админ",
+    "badgeYou": "Вы",
+    "removeConfirm": "Удалить {{name}}? Доступ будет потерян сразу.",
+    "newPasswordPlaceholder": "Новый пароль для {{name}}",
+    "setNewPassword": "Установить новый пароль",
+    "usernameTaken": "Это имя пользователя уже занято",
+    "createError": "Не удалось создать участника.",
+    "removeError": "Не удалось удалить участника.",
+    "resetError": "Не удалось сбросить пароль."
+  },
+  "settings": {
+    "title": "Настройки",
+    "account": "Аккаунт",
+    "language": "Язык",
+    "signOut": "Выйти",
+    "appearance": "Оформление",
+    "color": "Цвет",
+    "themeLight": "Светлая",
+    "themeDark": "Тёмная",
+    "themeAuto": "Авто",
+    "changePassword": "Сменить пароль"
+  },
+  "errors": {
+    "sessionExpired": "Сессия истекла. Войдите снова.",
+    "usernameTaken": "Это имя пользователя уже занято",
+    "cannotDeleteSelf": "Вы не можете удалить собственную учётную запись",
+    "cannotDeleteLastAdmin": "Нельзя удалить последнего администратора",
+    "userNotFound": "Этого участника больше нет"
+  },
+  "a11y": {
+    "signOut": "Выйти",
+    "manageMembers": "Управление участниками",
+    "settings": "Настройки",
+    "backToLists": "Назад к спискам",
+    "addItem": "Добавить товар",
+    "addMember": "Добавить участника",
+    "createList": "Создать список",
+    "toggleQuantity": "Переключить поле количества",
+    "check": "Отметить",
+    "uncheck": "Снять отметку",
+    "removeItem": "Удалить {{name}}",
+    "deleteList": "Удалить {{name}}",
+    "removeMember": "Удалить {{name}}",
+    "resetPasswordFor": "Сбросить пароль для {{name}}",
+    "back": "Назад"
+  }
+}

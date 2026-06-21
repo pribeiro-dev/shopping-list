@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "ஷாப்பிங் பட்டியல்"
+  },
+  "auth": {
+    "signInSubtitle": "உங்கள் வீட்டில் உள்நுழையவும்.",
+    "username": "பயனர்பெயர்",
+    "usernamePlaceholder": "உங்கள் பயனர்பெயர்",
+    "password": "கடவுச்சொல்",
+    "passwordPlaceholder": "உங்கள் கடவுச்சொல்",
+    "signIn": "உள்நுழை",
+    "needAccount": "கணக்கு தேவையா? உங்களைச் சேர்க்க உங்கள் வீட்டு நிர்வாகியிடம் கேளுங்கள்.",
+    "wrongCredentials": "பயனர்பெயர் அல்லது கடவுச்சொல் தவறு",
+    "currentPassword": "தற்போதைய கடவுச்சொல்",
+    "newPassword": "புதிய கடவுச்சொல்",
+    "newPasswordHint": "குறைந்தது 8 எழுத்துகள்",
+    "mustChangeSubtitle": "உங்கள் கணக்கு தற்காலிக கடவுச்சொல்லைப் பயன்படுத்துகிறது. தொடர உங்கள் சொந்தக் கடவுச்சொல்லை அமைக்கவும்.",
+    "wrongCurrentPassword": "தற்போதைய கடவுச்சொல் தவறானது",
+    "tooManyAttempts": "அதிக முயற்சிகள். காத்திருந்து மீண்டும் முயற்சிக்கவும்."
+  },
+  "common": {
+    "genericError": "ஏதோ தவறு நடந்தது. மீண்டும் முயற்சிக்கவும்."
+  },
+  "lists": {
+    "title": "உங்கள் பட்டியல்கள்",
+    "newList": "புதிய பட்டியல்",
+    "newListPlaceholder": "பட்டியல் பெயர் (எ.கா.: வாரச் சந்தை)",
+    "emptyTitle": "இன்னும் பட்டியல்கள் இல்லை",
+    "emptySubtitle": "பொருட்களைச் சேர்க்கத் தொடங்க உங்கள் முதல் பட்டியலை உருவாக்கவும்.",
+    "cardEmpty": "காலி",
+    "cardSummary": "{{left}} மீதம் · மொத்தம் {{total}}",
+    "deleteConfirm": "\"{{name}}\" மற்றும் அதன் அனைத்து பொருட்களையும் நீக்கவா?"
+  },
+  "list": {
+    "headerFallback": "பட்டியல்",
+    "clearDone": "முடிந்தவற்றை அழி",
+    "emptyTitle": "பட்டியலில் எதுவும் இல்லை",
+    "emptySubtitle": "கீழே உள்ள பட்டியில் தேவையானதைச் சேர்க்கவும்.",
+    "inCart": "கூடையில்",
+    "addPlaceholder": "பொருள் சேர்…",
+    "qtyPlaceholder": "அளவு (எ.கா.: 2L, 500g, x3)",
+    "addedBy": "{{name}} சேர்த்தார்",
+    "gotBy": "{{name}} எடுத்தார்"
+  },
+  "admin": {
+    "title": "உறுப்பினர்கள்",
+    "addMember": "உறுப்பினரைச் சேர்",
+    "usernamePlaceholder": "பயனர்பெயர்",
+    "displayNamePlaceholder": "காட்சிப் பெயர்",
+    "tempPasswordPlaceholder": "தற்காலிக கடவுச்சொல் (குறைந்தது 8 எழுத்துகள்)",
+    "makeAdmin": "இந்த உறுப்பினரை நிர்வாகியாக்கு",
+    "emptyTitle": "இன்னும் உறுப்பினர்கள் இல்லை",
+    "emptySubtitle": "+ பொத்தானால் முதலாமவரைச் சேர்க்கவும்.",
+    "badgeAdmin": "நிர்வாகி",
+    "badgeYou": "நீங்கள்",
+    "removeConfirm": "{{name}} ஐ அகற்றவா? அவர் உடனே அணுகலை இழப்பார்.",
+    "newPasswordPlaceholder": "{{name}} க்கான புதிய கடவுச்சொல்",
+    "setNewPassword": "புதிய கடவுச்சொல்லை அமை",
+    "usernameTaken": "அந்தப் பயனர்பெயர் ஏற்கனவே பயன்பாட்டில் உள்ளது",
+    "createError": "உறுப்பினரை உருவாக்க முடியவில்லை.",
+    "removeError": "உறுப்பினரை அகற்ற முடியவில்லை.",
+    "resetError": "கடவுச்சொல்லை மீட்டமைக்க முடியவில்லை."
+  },
+  "settings": {
+    "title": "அமைப்புகள்",
+    "account": "கணக்கு",
+    "language": "மொழி",
+    "signOut": "வெளியேறு",
+    "appearance": "தோற்றம்",
+    "color": "நிறம்",
+    "themeLight": "வெளிர்",
+    "themeDark": "இருண்ட",
+    "themeAuto": "தானியங்கி",
+    "changePassword": "கடவுச்சொல்லை மாற்று"
+  },
+  "errors": {
+    "sessionExpired": "அமர்வு முடிந்தது. மீண்டும் உள்நுழையவும்.",
+    "usernameTaken": "அந்தப் பயனர்பெயர் ஏற்கனவே பயன்பாட்டில் உள்ளது",
+    "cannotDeleteSelf": "உங்கள் சொந்தக் கணக்கை அகற்ற முடியாது",
+    "cannotDeleteLastAdmin": "கடைசி நிர்வாகியை அகற்ற முடியாது",
+    "userNotFound": "அந்த உறுப்பினர் இனி இல்லை"
+  },
+  "a11y": {
+    "signOut": "வெளியேறு",
+    "manageMembers": "உறுப்பினர்களை நிர்வகி",
+    "settings": "அமைப்புகள்",
+    "backToLists": "பட்டியல்களுக்குத் திரும்பு",
+    "addItem": "பொருள் சேர்",
+    "addMember": "உறுப்பினரைச் சேர்",
+    "createList": "பட்டியலை உருவாக்கு",
+    "toggleQuantity": "அளவு புலத்தை மாற்று",
+    "check": "குறி",
+    "uncheck": "குறியை நீக்கு",
+    "removeItem": "{{name}} ஐ அகற்று",
+    "deleteList": "{{name}} ஐ நீக்கு",
+    "removeMember": "{{name}} ஐ அகற்று",
+    "resetPasswordFor": "{{name}} இன் கடவுச்சொல்லை மீட்டமை",
+    "back": "பின்செல்"
+  }
+}
